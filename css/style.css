@@ -1,0 +1,33 @@
+*{
+    /* font-family: "Marcellus", serif; */
+    margin-top: 0;
+    padding-top: 0;
+}
+
+.marcellus-regular {
+    /* font-family: "Marcellus", serif; */
+    font-weight: 400;
+    font-style: normal;
+}
+
+body{
+    background-color: #F2F2E9;
+}
+
+/* header */
+.header-wrapper{
+    background-color: black;
+}
+
+/* main */
+.main-wrapper{
+    background-color: black;
+}
+
+.main-h1{
+    color: white;
+}
+
+.hero-section{
+    height: 500px;
+}
