@@ -1,137 +1,152 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Cars xmlns="http://classics.com/cars">
     <Car>
-        <Name>Mustang</Name>
+        <Name>Ford Mustang</Name>
         <Model>GT500</Model>
-        <Country>USA</Country>
         <Company>Ford</Company>
+        <Country>USA</Country>
         <Price>70000</Price>
-        <Year>2020</Year>
+        <Year>1967</Year>
+        <Image>images/car.jpeg</Image>
     </Car>
 
     <Car>
-        <Name>Mustang</Name>
-        <Model>GT500</Model>
+        <Name>Chevrolet Camaro</Name>
+        <Model>SS</Model>
+        <Company>Chevrolet</Company>
         <Country>USA</Country>
-        <Company>Ford</Company>
-        <Price>70000</Price>
-        <Year>2020</Year>
+        <Price>65000</Price>
+        <Year>1969</Year>
+        <Image>images/car.jpeg</Image>
     </Car>
 
     <Car>
-        <Name>Mustang</Name>
-        <Model>GT500</Model>
+        <Name>Chevrolet Corvette</Name>
+        <Model>Stingray</Model>
+        <Company>Chevrolet</Company>
         <Country>USA</Country>
-        <Company>Ford</Company>
-        <Price>70000</Price>
-        <Year>2020</Year>
+        <Price>80000</Price>
+        <Year>1971</Year>
+        <Image>images/car.jpeg</Image>
     </Car>
 
     <Car>
-        <Name>Mustang</Name>
-        <Model>GT500</Model>
+        <Name>Dodge Charger</Name>
+        <Model>R/T</Model>
+        <Company>Dodge</Company>
         <Country>USA</Country>
-        <Company>Ford</Company>
-        <Price>70000</Price>
-        <Year>2020</Year>
+        <Price>72000</Price>
+        <Year>1970</Year>
+        <Image>images/car.jpeg</Image>
     </Car>
 
     <Car>
-        <Name>Mustang</Name>
-        <Model>GT500</Model>
+        <Name>Pontiac Firebird</Name>
+        <Model>Trans Am</Model>
+        <Company>Pontiac</Company>
         <Country>USA</Country>
-        <Company>Ford</Company>
-        <Price>70000</Price>
-        <Year>2020</Year>
+        <Price>60000</Price>
+        <Year>1977</Year>
+        <Image>images/car.jpeg</Image>
     </Car>
 
     <Car>
-        <Name>Mustang</Name>
-        <Model>GT500</Model>
-        <Country>USA</Country>
-        <Company>Ford</Company>
-        <Price>70000</Price>
-        <Year>2020</Year>
+        <Name>Volkswagen Beetle</Name>
+        <Model>Type 1</Model>
+        <Company>Volkswagen</Company>
+        <Country>Germany</Country>
+        <Price>25000</Price>
+        <Year>1965</Year>
+        <Image>images/car.jpeg</Image>
     </Car>
 
     <Car>
-        <Name>Mustang</Name>
-        <Model>GT500</Model>
-        <Country>USA</Country>
-        <Company>Ford</Company>
-        <Price>70000</Price>
-        <Year>2020</Year>
+        <Name>Mercedes-Benz</Name>
+        <Model>300SL Gullwing</Model>
+        <Company>Mercedes-Benz</Company>
+        <Country>Germany</Country>
+        <Price>1200000</Price>
+        <Year>1955</Year>
+        <Image>images/car.jpeg</Image>
     </Car>
 
     <Car>
-        <Name>Mustang</Name>
-        <Model>GT500</Model>
-        <Country>USA</Country>
-        <Company>Ford</Company>
-        <Price>70000</Price>
-        <Year>2020</Year>
+        <Name>Porsche 911</Name>
+        <Model>Classic</Model>
+        <Company>Porsche</Company>
+        <Country>Germany</Country>
+        <Price>150000</Price>
+        <Year>1964</Year>
+        <Image>images/car.jpeg</Image>
     </Car>
 
     <Car>
-        <Name>Mustang</Name>
-        <Model>GT500</Model>
-        <Country>USA</Country>
-        <Company>Ford</Company>
-        <Price>70000</Price>
-        <Year>2020</Year>
+        <Name>Jaguar E-Type</Name>
+        <Model>Series 1</Model>
+        <Company>Jaguar</Company>
+        <Country>UK</Country>
+        <Price>200000</Price>
+        <Year>1961</Year>
+        <Image>images/car.jpeg</Image>
     </Car>
 
     <Car>
-        <Name>Mustang</Name>
-        <Model>GT500</Model>
-        <Country>USA</Country>
-        <Company>Ford</Company>
-        <Price>70000</Price>
-        <Year>2020</Year>
+        <Name>Aston Martin</Name>
+        <Model>DB5</Model>
+        <Company>Aston Martin</Company>
+        <Country>UK</Country>
+        <Price>600000</Price>
+        <Year>1964</Year>
+        <Image>images/car.jpeg</Image>
     </Car>
 
     <Car>
-        <Name>Mustang</Name>
-        <Model>GT500</Model>
-        <Country>USA</Country>
-        <Company>Ford</Company>
-        <Price>70000</Price>
-        <Year>2020</Year>
+        <Name>Rolls-Royce</Name>
+        <Model>Silver Cloud</Model>
+        <Company>Rolls-Royce</Company>
+        <Country>UK</Country>
+        <Price>300000</Price>
+        <Year>1959</Year>
+        <Image>images/car.jpeg</Image>
     </Car>
 
     <Car>
-        <Name>Mustang</Name>
-        <Model>GT500</Model>
-        <Country>USA</Country>
-        <Company>Ford</Company>
-        <Price>70000</Price>
-        <Year>2020</Year>
+        <Name>Ferrari</Name>
+        <Model>250 GTO</Model>
+        <Company>Ferrari</Company>
+        <Country>Italy</Country>
+        <Price>70000000</Price>
+        <Year>1962</Year>
+        <Image>images/car.jpeg</Image>
     </Car>
 
     <Car>
-        <Name>Mustang</Name>
-        <Model>GT500</Model>
-        <Country>USA</Country>
-        <Company>Ford</Company>
-        <Price>70000</Price>
-        <Year>2020</Year>
+        <Name>Lamborghini</Name>
+        <Model>Miura</Model>
+        <Company>Lamborghini</Company>
+        <Country>Italy</Country>
+        <Price>1500000</Price>
+        <Year>1966</Year>
+        <Image>images/car.jpeg</Image>
     </Car>
 
     <Car>
-        <Name>Mustang</Name>
-        <Model>GT500</Model>
-        <Country>USA</Country>
-        <Company>Ford</Company>
-        <Price>70000</Price>
-        <Year>2020</Year>
+        <Name>Alfa Romeo</Name>
+        <Model>Spider</Model>
+        <Company>Alfa Romeo</Company>
+        <Country>Italy</Country>
+        <Price>90000</Price>
+        <Year>1969</Year>
+        <Image>images/car.jpeg</Image>
     </Car>
 
     <Car>
-        <Name>Mustang</Name>
-        <Model>GT500</Model>
-        <Country>USA</Country>
-        <Company>Ford</Company>
-        <Price>70000</Price>
-        <Year>2020</Year>
+        <Name>Toyota 2000GT</Name>
+        <Model>Coupe</Model>
+        <Company>Toyota</Company>
+        <Country>Japan</Country>
+        <Price>1200000</Price>
+        <Year>1967</Year>
+        <Image>images/car.jpeg</Image>
     </Car>
 </Cars>
