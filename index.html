@@ -4,6 +4,10 @@
         <title>Classics Car Collections</title>
         <link rel="stylesheet" href="css/bootstrap.css">
         <link rel="stylesheet" href="css/style.css">
+
+        <!-- font style -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <script src="https://kit.fontawesome.com/d20f1d4040.js" crossorigin="anonymous"></script>
     </head>
     <body>   
         <header>
@@ -20,17 +24,16 @@
                         <!-- Navigation Menu -->
                         <nav class="navbar navbar-expand-md" data-bs-theme="dark">
                             <ul class="navbar-nav flex-row gap-3">
-                            <li><a href="index.html" class="nav-link">Home</a></li>
-                            <li><a href="about.html" class="nav-link">About</a></li>
-                            <li><a href="shop.html" class="nav-link">Shop</a></li>
-                            <li><a href="gift.html" class="nav-link">Gift Card</a></li>
+                            <li><a href="index.html" class="nav-link">Vehicles</a></li>
+                            <li><a href="index.html" class="nav-link">Offers</a></li>
+                            <li><a href="index.html" class="nav-link">Finance</a></li>
+                            <li><a href="index.html" class="nav-link">Service</a></li>
+                            <li><a href="index.html" class="nav-link">About Us</a></li>
                             </ul>
                         </nav>         
                         <!-- Icons (Right) -->
                         <div class="col-md-3 text-end">
                             <i class="fa-solid fa-user mx-2"></i>
-                            <i class="fa-solid fa-magnifying-glass mx-2"></i>
-                            <i class="fa-solid fa-cart-shopping mx-2"></i>
                         </div>
                     </div>
                 </div>
@@ -42,66 +45,18 @@
                 <h1 class="main-h1 text-center pt-5">Find Your Dream Car</h1>
                 <div class="hero-section">
                     <img>
-                </div>
-                <div class="car-list container mt-4">
-                    <div class="row">
-                        <div class="col-md-4 mb-3">
-                            <div class="p-3 border bg-light">Box 1</div>
-                        </div>
-                        <div class="col-md-4 mb-3">
-                            <div class="p-3 border bg-light">Box 2</div>
-                        </div>
-                        <div class="col-md-4 mb-3">
-                            <div class="p-3 border bg-light">Box 3</div>
-                        </div>
-
-                        <div class="col-md-4 mb-3">
-                            <div class="p-3 border bg-light">Box 4</div>
-                        </div>
-                        <div class="col-md-4 mb-3">
-                            <div class="p-3 border bg-light">Box 5</div>
-                        </div>
-                        <div class="col-md-4 mb-3">
-                            <div class="p-3 border bg-light">Box 6</div>
-                        </div>
-
-                        <div class="col-md-4 mb-3">
-                            <div class="p-3 border bg-light">Box 7</div>
-                        </div>
-                        <div class="col-md-4 mb-3">
-                            <div class="p-3 border bg-light">Box 8</div>
-                        </div>
-                        <div class="col-md-4 mb-3">
-                            <div class="p-3 border bg-light">Box 9</div>
-                        </div>
-
-                        <div class="col-md-4 mb-3">
-                            <div class="p-3 border bg-light">Box 10</div>
-                        </div>
-                        <div class="col-md-4 mb-3">
-                            <div class="p-3 border bg-light">Box 11</div>
-                        </div>
-                        <div class="col-md-4 mb-3">
-                            <div class="p-3 border bg-light">Box 12</div>
-                        </div>
-
-                        <div class="col-md-4 mb-3">
-                            <div class="p-3 border bg-light">Box 13</div>
-                        </div>
-                        <div class="col-md-4 mb-3">
-                            <div class="p-3 border bg-light">Box 14</div>
-                        </div>
-                        <div class="col-md-4 mb-3">
-                            <div class="p-3 border bg-light">Box 15</div>
-                        </div>
+                    <div class="button-list text-center">
+                        <button id="Btn" type="button" class="btn btn-primary mt-3">
+                            Show Car Collections
+                        </button>
                     </div>
                 </div>
 
-
-                <button id="Btn" type="button">
-                Get my Car collection</button>
-
-                <p id="myList"></p>
+                <div class="car-list container">
+                    <div class="row" id="myList">
+                        <!-- Javascript Boxes and XML Data-->
+                    </div>
+                </div>
            </div>
         </main>
 
