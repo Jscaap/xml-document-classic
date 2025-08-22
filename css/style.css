@@ -19,6 +19,14 @@ body{
     background-color: black;
 }
 
+.nav-link{
+    color: white;
+}
+
+.fa-solid{
+    color: white;
+}
+
 /* main */
 .main-wrapper{
     background-color: black;
@@ -29,5 +37,9 @@ body{
 }
 
 .hero-section{
-    height: 650px;
+    height: 700px;
+}
+
+.list-button{
+    margin-top: -10px;
 }
