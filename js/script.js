@@ -23,10 +23,6 @@ function myFunction(xml) {
     var price = cars[i].getElementsByTagNameNS(ns, "Price")[0].textContent;
     var year = cars[i].getElementsByTagNameNS(ns, "Year")[0].textContent;
 
-    // Get image path if available, otherwise use a default placeholder
-    var imageTag = cars[i].getElementsByTagNameNS(ns, "Image")[0];
-    var image = imageTag ? imageTag.textContent : "images/default.jpg";
-
     // Create a column for each car
     var col = document.createElement("div");
     col.className = "col-md-4 mb-3";
@@ -34,7 +30,6 @@ function myFunction(xml) {
     // Fill the column with car information 
     col.innerHTML = `
       <div class="car p-3 border rounded-3 shadow-sm bg-light">
-        <img src="${image}" alt="${name}" class="img-fluid mb-2 rounded-3">
         <h5 class="fw-bold">${name} (${year})</h5>
         <p><strong>Model:</strong> ${model}</p>
         <p><strong>Company:</strong> ${company}</p>

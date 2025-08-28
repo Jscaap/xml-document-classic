@@ -7,7 +7,6 @@
         <Country>USA</Country>
         <Price>70000</Price>
         <Year>1967</Year>
-        <Image>images/car.jpeg</Image>
     </Car>
 
     <Car>
@@ -17,7 +16,6 @@
         <Country>USA</Country>
         <Price>65000</Price>
         <Year>1969</Year>
-        <Image>images/car.jpeg</Image>
     </Car>
 
     <Car>
@@ -27,7 +25,6 @@
         <Country>USA</Country>
         <Price>80000</Price>
         <Year>1971</Year>
-        <Image>images/car.jpeg</Image>
     </Car>
 
     <Car>
@@ -37,7 +34,6 @@
         <Country>USA</Country>
         <Price>72000</Price>
         <Year>1970</Year>
-        <Image>images/car.jpeg</Image>
     </Car>
 
     <Car>
@@ -47,7 +43,6 @@
         <Country>USA</Country>
         <Price>60000</Price>
         <Year>1977</Year>
-        <Image>images/car.jpeg</Image>
     </Car>
 
     <Car>
@@ -57,7 +52,6 @@
         <Country>Germany</Country>
         <Price>25000</Price>
         <Year>1965</Year>
-        <Image>images/car.jpeg</Image>
     </Car>
 
     <Car>
@@ -67,7 +61,6 @@
         <Country>Germany</Country>
         <Price>1200000</Price>
         <Year>1955</Year>
-        <Image>images/car.jpeg</Image>
     </Car>
 
     <Car>
@@ -77,7 +70,6 @@
         <Country>Germany</Country>
         <Price>150000</Price>
         <Year>1964</Year>
-        <Image>images/car.jpeg</Image>
     </Car>
 
     <Car>
@@ -87,7 +79,6 @@
         <Country>UK</Country>
         <Price>200000</Price>
         <Year>1961</Year>
-        <Image>images/car.jpeg</Image>
     </Car>
 
     <Car>
@@ -97,7 +88,6 @@
         <Country>UK</Country>
         <Price>600000</Price>
         <Year>1964</Year>
-        <Image>images/car.jpeg</Image>
     </Car>
 
     <Car>
@@ -107,7 +97,6 @@
         <Country>UK</Country>
         <Price>300000</Price>
         <Year>1959</Year>
-        <Image>images/car.jpeg</Image>
     </Car>
 
     <Car>
@@ -117,7 +106,6 @@
         <Country>Italy</Country>
         <Price>70000000</Price>
         <Year>1962</Year>
-        <Image>images/car.jpeg</Image>
     </Car>
 
     <Car>
@@ -127,7 +115,6 @@
         <Country>Italy</Country>
         <Price>1500000</Price>
         <Year>1966</Year>
-        <Image>images/car.jpeg</Image>
     </Car>
 
     <Car>
@@ -137,7 +124,6 @@
         <Country>Italy</Country>
         <Price>90000</Price>
         <Year>1969</Year>
-        <Image>images/car.jpeg</Image>
     </Car>
 
     <Car>
@@ -147,6 +133,5 @@
         <Country>Japan</Country>
         <Price>1200000</Price>
         <Year>1967</Year>
-        <Image>images/car.jpeg</Image>
     </Car>
 </Cars>
